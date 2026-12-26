@@ -11,22 +11,22 @@ El datapack trae dos herramientas que se obtienen con el comando **/function wor
 - **[Rellenar/Borrar]:** Rellena el área seleccionada con el bloque que tenga el jugador en la mano izquierda, en caso de estar vacía, lo rellena con aire (borra lo que haya). Se usa con clic derecho.
 
 ## ¿Cómo usarlo?
->[!VERSIÓN]
+>[!NOTE]
 >Hecho para la versión 26.3 de Minecraft Java.
 >Es necesario Python 3.14 o superior.
 
- En la carpeta raíz del proyecto, ejecutar los siguientes comandos en una terminal:
- ```powershell
+ En la carpeta raíz del proyecto, ejecutar el siguiente comando en una terminal:
+ ```Python
 py -m venv .venv
 .venv\Scripts\Activate.ps1
-python -m pip install -r requirements.txt
+Python -m pip install -r requirements.txt
 beet build
 ```
 Con ello, instalarás las dependencias y compilarás el proyecto. El compilado crea una carpeta llamada "build" (se puede cambiar el nombre desde el beet.json) en ella estará la carpeta del datapack ya lista para meter en el mundo.
 
 La carpeta del datapack estará dentro de build: `build/world_edit_by_xz_bolt_version_data_pack`
 
->[!OJO]
+>[!WARNING]
 >Este proyecto es el código base escrito en Bolt, una herramienta que combina la sintaxis de mcfunction con la de Python, por ende, no funciona aún como datapack, debe ser compilado primero para eso.
 
 ## ¿Por qué existe esta bazofia?
