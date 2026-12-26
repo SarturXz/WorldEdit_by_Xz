@@ -1,0 +1,13 @@
+def mensaje_seleccion(num, ejes):
+    partes = []
+    for i, eje in enumerate(ejes):
+        if i == 0:
+            prefijo = ""
+        else:
+            prefijo = " "
+        partes.append(f'{{text:"{prefijo}{eje.upper()}: ",bold:true,color:"yellow"}}')
+        partes.append(f'{{nbt:"{eje}",storage:"worldedit:data",bold:true,color:"yellow"}}')
+    
+    lista_hover = ",".join(partes)
+    comando = f'tellraw @s {{text:"[Bloque {num} seleccionado]",bold:true,italic:true,color:"aqua",hover_event:{{action:"show_text",value:[{lista_hover}]}}}}'
+    raw $comando

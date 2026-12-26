@@ -1,0 +1,4 @@
+from bolt_expressions import Data
+
+storage = Data.storage("worldedit:data")
+player = Data.entity("@s")

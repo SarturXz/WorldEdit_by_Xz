@@ -1,0 +1,16 @@
+{
+  "name": "World Edit by Xz (Bolt version)",
+  "description": "World Edit con Bolt por Xz",
+  "minecraft": "26.3",
+  "require": ["bolt", "bolt_expressions"],
+  "meta": {
+    "bolt_expressions": {
+      "objective_prefix": "we."
+    }
+  },
+  "pipeline": ["mecha"],
+  "data_pack": {
+    "load": ["src"]
+  },
+  "output": "build"
+}

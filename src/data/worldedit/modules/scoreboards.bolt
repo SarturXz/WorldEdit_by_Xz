@@ -1,0 +1,15 @@
+from bolt_expressions import Scoreboard
+
+clic = Scoreboard.objective("we_clic", "minecraft.used:minecraft.carrot_on_a_stick")
+agachado = Scoreboard.objective("we_agachado", "minecraft.custom:minecraft.sneak_time")
+pasos = Scoreboard.objective("we_pasos", "dummy")
+
+id = Scoreboard.objective("we_id", "dummy")
+
+x1 = Scoreboard.objective("we_x1", "dummy")
+y1 = Scoreboard.objective("we_y1", "dummy")
+z1 = Scoreboard.objective("we_z1", "dummy")
+
+x2 = Scoreboard.objective("we_x2", "dummy")
+y2 = Scoreboard.objective("we_y2", "dummy")
+z2 = Scoreboard.objective("we_z2", "dummy")

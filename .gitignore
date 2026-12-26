@@ -1,0 +1,4 @@
+.venv/
+.beet_cache/
+build/
+__pycache__/
