@@ -11,7 +11,7 @@ El datapack trae dos herramientas que se obtienen con el comando **/function wor
 - **[Rellenar/Borrar]:** Rellena el área seleccionada con el bloque que tenga el jugador en la mano izquierda, en caso de estar vacía, lo rellena con aire (borra lo que haya). Se usa con clic derecho.
 
 ## ¿Cómo usarlo?
->[!NOTE]
+>[!VERSIÓN]
 >Hecho para la versión 26.3 de Minecraft Java.
 >Es necesario Python 3.14 o superior.
 
@@ -26,7 +26,7 @@ Con ello, instalarás las dependencias y compilarás el proyecto. El compilado c
 
 La carpeta del datapack estará dentro de build: `build/world_edit_by_xz_bolt_version_data_pack`
 
->[!WARNING]
+>[!OJO]
 >Este proyecto es el código base escrito en Bolt, una herramienta que combina la sintaxis de mcfunction con la de Python, por ende, no funciona aún como datapack, debe ser compilado primero para eso.
 
 ## ¿Por qué existe esta bazofia?
