@@ -1,7 +1,0 @@
-.vscode/
-.venv/
-.beet_cache/
-build/
-__pycache__/
-*.rar
-*.zip
