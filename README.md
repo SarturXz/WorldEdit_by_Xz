@@ -15,11 +15,11 @@ El datapack trae dos herramientas que se obtienen con el comando **/function wor
 >Hecho para la versión 26.3 de Minecraft Java.
 >Es necesario Python 3.14 o superior.
 
- En la carpeta raíz del proyecto, ejecutar el siguiente comando en una terminal:
- ```Python
+ En la carpeta raíz del proyecto, ejecutar los siguientes comandos en una terminal:
+ ```powershell
 py -m venv .venv
 .venv\Scripts\Activate.ps1
-Python -m pip install -r requirements.txt
+python -m pip install -r requirements.txt
 beet build
 ```
 Con ello, instalarás las dependencias y compilarás el proyecto. El compilado crea una carpeta llamada "build" (se puede cambiar el nombre desde el beet.json) en ella estará la carpeta del datapack ya lista para meter en el mundo.
