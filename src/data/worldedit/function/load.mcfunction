@@ -12,4 +12,12 @@ scoreboard players reset * we.we_x2
 scoreboard players reset * we.we_y2
 scoreboard players reset * we.we_z2
 
+scoreboard players reset * we.we_min_x
+scoreboard players reset * we.we_min_y
+scoreboard players reset * we.we_min_z
+
+scoreboard players reset * we.we_tamano_x
+scoreboard players reset * we.we_tamano_x
+scoreboard players reset * we.we_tamano_x
+
 kill @e[type=minecraft:block_display,tag=we_marca]

@@ -12,5 +12,8 @@
   "data_pack": {
     "load": ["src"]
   },
+    "resource_pack": {
+    "load": ["src"]
+  },
   "output": "build"
 }

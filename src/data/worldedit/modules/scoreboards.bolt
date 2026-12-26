@@ -13,3 +13,27 @@ z1 = Scoreboard.objective("we_z1", "dummy")
 x2 = Scoreboard.objective("we_x2", "dummy")
 y2 = Scoreboard.objective("we_y2", "dummy")
 z2 = Scoreboard.objective("we_z2", "dummy")
+
+min_x = Scoreboard.objective("we_min_x", "dummy")
+min_y = Scoreboard.objective("we_min_y", "dummy")
+min_z = Scoreboard.objective("we_min_z", "dummy")
+
+tamano_x = Scoreboard.objective("we_tamano_x", "dummy")
+tamano_y = Scoreboard.objective("we_tamano_y", "dummy")
+tamano_z = Scoreboard.objective("we_tamano_z", "dummy")
+
+marca1 = Scoreboard.objective("we_marca1", "dummy")
+marca2 = Scoreboard.objective("we_marca2", "dummy")
+
+respaldo_ok = Scoreboard.objective("we_respaldo_ok", "dummy")
+
+destino_x = Scoreboard.objective("we_destino_x", "dummy")
+fin_x     = Scoreboard.objective("we_fin_x", "dummy")
+
+modo = Scoreboard.objective("we_modo", "trigger")
+
+tamano_pincel = Scoreboard.objective("we_pincel", "dummy")
+pincel_min_x = Scoreboard.objective("we_pincel_x", "dummy")
+pincel_min_y = Scoreboard.objective("we_pincel_y", "dummy")
+pincel_min_z = Scoreboard.objective("we_pincel_z", "dummy")
+
