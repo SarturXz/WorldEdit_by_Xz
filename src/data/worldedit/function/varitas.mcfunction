@@ -14,3 +14,5 @@ selector()
 fill()
 deshacer()
 pincel()
+
+#No sé que hice pero hice mrd todo
