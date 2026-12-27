@@ -1,5 +1,7 @@
 from worldedit:data import storage
 
+#Mi loco por qué mrd github no me deja hacer releases normales????
+
 say datapack cargado
 
 storage.bloque = "minecraft:stone"
