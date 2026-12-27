@@ -56,9 +56,9 @@ A pesar de ello, quiero seguir usándola y desarrollar mis futuros proyectos en 
 ## Cosas a tener en cuenta
 - No probé el datapack en multiplayer. Teóricamente, los errores importantes que se pueden presentar en este modo están resueltos, pero aún no ha sido testeado fuera del modo singleplayer.
 
-- El comando **/fill** de Minecraft tiene un límite de 32768, y el rellenar del datapack tiene un límite de 64x64 bloques en los ejes x y z. Lo que significa que, en un área de 64x64, solo podrás llenar 8 bloques de altura, ya que más altura sobrepasaría el límite de bloques del comando fill. Para cambiar esto, puedes modificar el `max_block_modifications` del comando */gamerule*.
+- El comando **/fill** de Minecraft tiene un límite de 32768 bloques, y el rellenar del datapack tiene un límite de 64x64 bloques en los ejes *X* y *Z*. Lo que significa que, en un área de 64x64, solo podrás llenar 8 bloques de altura, ya que más altura sobrepasaría el límite de bloques del comando fill. Para cambiar esto, puedes modificar el `max_block_modifications` del comando */gamerule*.
 
-- Continuando con lo anterior, el límite de 64x64 bloques en los ejes x y z se debe a cómo funciona el sistema de respaldo de área. Para que la herramienta de deshacer pueda funcionar, se crea una dimensión vacía y se fuerza la carga de sus chunks. Para evitar problemas de rendimiento, limité el área de llenado.
+- Continuando con lo anterior, el límite de 64x64 bloques en los ejes *X* y *Z* se debe a cómo funciona el sistema de respaldo de área. Para que la herramienta de deshacer pueda funcionar, se crea una dimensión vacía y se fuerza la carga de sus chunks. Para evitar problemas de rendimiento, limité el área de llenado.
 
 - Terminando con este punto, y como había dicho antes, el datapack crea una dimensión vacía nueva, usando lo que el juego detecta como *"Opciones experimentales"*. Cualquier problema o bug con respecto a esto, por favor, házmelo saber.
 
